@@ -28,13 +28,15 @@ Fun Stuff
 
 I believe firmly in the free dissemination of knowledge. To this end, I have been writing open access physics textbooks across my time at the University of Florida. I have self-published an introductory classical mechanics textbook, which I've dubbed "Physics 1 Forever," on Zenodo.
 
-* **J.N. Grossmann III**, "Physics 1 Forever," Zenodo. https://doi.org/10.5281/zenodo.19667306
+* **J.N. Grossmann III**, "Physics 1 Forever." Zenodo, 2026. https://doi.org/10.5281/zenodo.19667306
 
 My Physics 1 textbook, which I authored in its entirety by myself, covers Newtonian mechanics, encompassing linear and rotational dynamics and elements of continuum mechanics. This book chronicles a trajectory in introductory physics exactly as I learned it, and if even one person is able to look at this book and understand a concept or problem better, then it was worth creating. Additionally, I included bonus sections on special relativity, Lagrangian and Hamiltonian mechanics, a brief discussion of quantum mechanics and the Schrödinger equation, and a computational exploration of the chaotic behavior in a double pendulum system.
 
 There will be another. My next book, "Physics 2 Genesis," will cover classical electromagnetism, optics, and thermodynamics, alongside the topics explored in a modern physics course. The book will also encompass concepts from higher-level electromagnetism, quantum mechanics, and thermal physics courses. It will also be flatly of a much higher quality than its predecessor, as I have become better at instructional writing and at using LaTeX through the process of creating these books. 
 
-I will publish an interim version of the next book once the classical electromagnetism and optics portion of the text is complete. (I should be able to publish this interim version soon.)
+I have published an interim version of the next book with the classical electromagnetism and optics portion of the text.
+
+* **J.N. Grossmann III**, "Physics 2 Genesis." Zenodo, 2026. https://doi.org/10.5281/zenodo.22770010
 
 Of course, with the additional topics these books explore, their identities certainly no longer align perfectly with traditional Physics 1 and Physics 2 courses, instead charting a trajectory that significantly surpasses the content these courses normally cover. However, these books are a passion project of mine, and I want to encompass as much of the content of a standard physics major as I can. 
 
