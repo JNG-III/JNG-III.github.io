@@ -43,7 +43,6 @@ I synthesized various STO(111) 2DEG devices that were stable under ambient condi
 * **J.N. Grossmann III**, A. Heltman, Y. Gao, Q. Li, "Synthesis of Stable High Mobility 2D Electron Gas at SrTiO3 Interfaces and Electrical Characterization of Hall Bar Devices at Varying Growth Conditions," University of Florida Center for Undergraduate Research 2026 Fall Symposium.
 
 <p float="left">
-  <img src="" width="80%" />
   <img src="../images/1000016627.jpg" width="49.5%" />
   <img src="../images/IMG_5992.JPG" width="49.5%" />
 </p>
