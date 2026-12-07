@@ -45,7 +45,7 @@ I synthesized various STO(111) 2DEG devices that were stable under ambient condi
 <p float="left">
   <img src="" width="80%" />
   <img src="../images/1000016627.jpg" width="49.5%" />
-  <img src="../files/IMG_5992.jpg" width="49.5%" />
+  <img src="../images/IMG_5992.JPG" width="49.5%" />
 </p>
 
 Collider Physics at the Higgs Frontier -- University of Florida Research Course
